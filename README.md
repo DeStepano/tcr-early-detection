@@ -15,11 +15,15 @@
 | Разреженное внимание с сохранением среднего | [methods.tex](parts/methods.tex) | 14–15 |
 | Литература | [references.tex](parts/references.tex) | 16 |
 
+## Литература
+
+[Каталог PDF](literature.pdf) · [Ссылки на все 10 источников и приложения](literature.md)
+
 ## Сборка
 
-В Overleaf выбрать New Project → Upload Project и загрузить overleaf.zip. Главный документ — main.tex, компилятор — XeLaTeX. Библиография включена в исходники. При локальной сборке выполнить `latexmk -xelatex main.tex` либо `tectonic main.tex`. Для обновления архива выполнить `zip -X overleaf.zip main.tex latexmkrc includes/Thesis.cls includes/LICENSE parts/*.tex`.
+В Overleaf выбрать New Project → Upload Project и загрузить overleaf.zip. Главный документ — main.tex, подходят pdfLaTeX и XeLaTeX. Библиография включена в исходники. При локальной сборке выполнить `latexmk -xelatex main.tex` либо `latexmk -pdf main.tex`. Для обновления архива выполнить `zip -X overleaf.zip main.tex latexmkrc includes/Thesis.cls includes/LICENSE parts/*.tex`.
 
-Включён адаптированный [класс ВКР ФКН ВШЭ](https://github.com/viafanasyev/bachelor-thesis-template/tree/539c9ed271c2172b6d5fdc55b8e45bf1e829b076) Виталия Афанасьева. Сохранены основа article, формат A4, поля, кегль и отступы. Для семинара сокращён титульный лист, добавлена поддержка Unicode, заменена система библиографии. [Лицензия MIT исходного класса](includes/LICENSE). Локальный PDF собран с Times New Roman. При его отсутствии используются Liberation Serif или CMU Serif, поэтому переносы строк могут отличаться.
+Включён адаптированный [класс ВКР ФКН ВШЭ](https://github.com/viafanasyev/bachelor-thesis-template/tree/539c9ed271c2172b6d5fdc55b8e45bf1e829b076) Виталия Афанасьева. Сохранены основа article, формат A4, поля, кегль и отступы. Для семинара сокращён титульный лист, добавлена поддержка Unicode, заменена система библиографии. [Лицензия MIT исходного класса](includes/LICENSE). PDF в репозитории собран через pdfLaTeX. В XeLaTeX переносы могут отличаться из-за выбора шрифта.
 
 ## Доклад на научном семинаре
 

@@ -25,20 +25,27 @@
 \ProvidesClass{includes/Thesis}
 
 \LoadClass[a4paper, 12pt]{article}
-% Seminar edition. XeLaTeX, short title page and native LaTeX citations.
+% Seminar edition. pdfLaTeX and XeLaTeX, short title page and native LaTeX citations.
+\RequirePackage{iftex}
+\ifPDFTeX
+\RequirePackage[T1,T2A]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[english,russian]{babel}
+\else
 \RequirePackage{fontspec}
 \defaultfontfeatures{Ligatures=TeX}
 \IfFontExistsTF{Times New Roman}
- {\setmainfont{Times New Roman}\newfontfamily\cyrillicfont{Times New Roman}}
+ {\setmainfont{Times New Roman}}
  {\IfFontExistsTF{Liberation Serif}
-  {\setmainfont{Liberation Serif}\newfontfamily\cyrillicfont{Liberation Serif}}
-  {\setmainfont{CMU Serif}\newfontfamily\cyrillicfont{CMU Serif}}}
-\RequirePackage{polyglossia}
-\setdefaultlanguage{russian}
-\RequirePackage{geometry,amsmath,amssymb,booktabs,array,tabularx,xcolor,hyperref}
+  {\setmainfont{Liberation Serif}}
+  {\setmainfont{CMU Serif}}}
+\RequirePackage[english,russian]{babel}
+\fi
+\RequirePackage{geometry,amsmath,amssymb,booktabs,array,tabularx,xcolor}
+\RequirePackage[unicode]{hyperref}
 \parindent=12.5mm
 \geometry{left=30mm, right=15mm, top=20mm, bottom=20mm, headheight=20mm}
-\linespread{1.25}
+\ifPDFTeX\linespread{1.12}\else\linespread{1.25}\fi
 \raggedbottom
 \setlength{\emergencystretch}{2em}
 \clubpenalty=10000

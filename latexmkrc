@@ -1,1 +1,1 @@
-$pdf_mode = 5;
+# Compiler selection is controlled by the Overleaf project settings.
