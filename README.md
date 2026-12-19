@@ -20,3 +20,9 @@
 В Overleaf выбрать New Project → Upload Project и загрузить overleaf.zip. Главный документ — main.tex, компилятор — XeLaTeX. Библиография включена в исходники. При локальной сборке выполнить `latexmk -xelatex main.tex` либо `tectonic main.tex`. Для обновления архива выполнить `zip -X overleaf.zip main.tex latexmkrc includes/Thesis.cls includes/LICENSE parts/*.tex`.
 
 Включён адаптированный [класс ВКР ФКН ВШЭ](https://github.com/viafanasyev/bachelor-thesis-template/tree/539c9ed271c2172b6d5fdc55b8e45bf1e829b076) Виталия Афанасьева. Сохранены основа article, формат A4, поля, кегль и отступы. Для семинара сокращён титульный лист, добавлена поддержка Unicode, заменена система библиографии. [Лицензия MIT исходного класса](includes/LICENSE). Локальный PDF собран с Times New Roman. При его отсутствии используются Liberation Serif или CMU Serif, поэтому переносы строк могут отличаться.
+
+## Доклад на научном семинаре
+
+[Презентация PowerPoint с заметками докладчика](seminar.pptx) · [Слайды в PDF](seminar.pdf)
+
+В презентации 14 слайдов. Числа на слайде 7 иллюстрируют механизм внимания на условном примере. На слайде 11 для LungTCR показан только раздел val по таблице S3 после исключения двух конфликтующих записей.
