@@ -39,7 +39,9 @@
  {\IfFontExistsTF{Liberation Serif}
   {\setmainfont{Liberation Serif}}
   {\setmainfont{CMU Serif}}}
-\RequirePackage[english,russian]{babel}
+\IfFileExists{russianb.ldf}{\RequirePackage[english,russian]{babel}}{%
+\RequirePackage{polyglossia}
+\setdefaultlanguage{russian}}
 \fi
 \RequirePackage{geometry,amsmath,amssymb,booktabs,array,tabularx,xcolor}
 \RequirePackage[unicode]{hyperref}
